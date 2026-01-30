@@ -41,3 +41,5 @@ WEB3-DAPP-UAS/
 ```bash
 git clone https://github.com/username/WEB3-DAPP-UAS.git
 cd WEB3-DAPP-UAS
+cd frontend
+npm start
